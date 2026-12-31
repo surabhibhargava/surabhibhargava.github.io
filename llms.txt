@@ -8,6 +8,7 @@ Specializes in Generative AI, Computer Vision, and Natural Language Processing, 
 
 - [Home](https://surabhibhargava.github.io/): Bio, career updates, awards, press, and contact details.
 - [Writing and talks](https://surabhibhargava.github.io/writing.html): Papers, patent applications, articles, and talks, newest first.
+- [CV](https://surabhibhargava.github.io/files/SurabhiBhargavaCV.pdf): Experience, education, publications, patents, and talks (PDF).
 
 ## Papers
 
