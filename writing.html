@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en" class="h-100">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Writing | Surabhi Bhargava</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-GJzZqFGwb1QTTN6wy59ffF1BuGJpLSa9DkKMp0DgiMDm4iYMj70gZWKYbI706tWS" crossorigin="anonymous">
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
+            integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
+            crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"
+            integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49"
+            crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js"
+            integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy"
+            crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css"
+          integrity="sha384-UHRtZLI+pbxtHCWp1t77Bi1L4ZtiqrqD80Kn4Z8NTSRyMA2Fd33n5dQ8lWUE00s/" crossorigin="anonymous">
+
+
+    <style>
+        @import url('https://rsms.me/inter/inter.css');
+
+        html,
+        * {
+            font-family: 'Inter', sans-serif !important;
+
+            letter-spacing: -0.011em;
+            /*font-family: 'Jost', sans-serif !important;*/
+            /*font-size: 18px;*/
+        }
+
+        @supports (font-variation-settings: normal) {
+
+            html,
+            * {
+                font-family: 'Inter var', sans-serif !important;
+            }
+        }
+
+        h4 {
+            font-weight: bold;
+            letter-spacing: -0.019em;
+        }
+
+        .headshot {
+            width: 230px;
+            height: 291px;
+            border-radius: .25rem;
+            background: rgba(0, 0, 0, 0.1);
+        }
+
+        .placeholder {
+            margin-right: 1rem !important;
+            width: 111px;
+            height: 111px;
+            border-radius: 0.25rem;
+            border: none;
+        }
+
+        nav.navbar {
+            margin: 0 auto;
+            /* center */
+        }
+
+        .class-listing {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .class-listing span {
+            margin: 5px 0;
+        }
+
+        a.disabledlink {
+            /* Make the disabled links grayish*/
+            color: gray;
+            /* And disable the pointer events */
+            pointer-events: none;
+        }
+
+        .paperitem {
+            display: flex;
+            align-items: center;
+            margin-top: 1rem !important;
+            margin-bottom: 1rem !important;
+        }
+
+        .paperitem video, .paperitem img {
+            margin-right: 1rem !important;
+            width: 111px;
+            border-radius: 0.25rem;
+            border: 1px solid #6c757d !important;
+        }
+
+        .paperitem span.new {
+            margin-left: 7px;
+            padding: 3px 5px;
+            color: white;
+            /* font-weight: 700; */
+            /* font-weight: 900; */
+            text-transform: uppercase;
+            /* letter-spacing: -0.05em; */
+            border-radius: 3px;
+            background-color: #F44336;
+            align-self: center;
+            font-size: 80%;
+        }
+
+        .paperitem > div {
+            color: #6c757d !important;
+            /*font-size: 1.25em;*/
+        }
+
+        .paperitem > div > b:first-child {
+            color: #212529;
+            display: flex;
+        }
+
+        #navbarNav a {
+            font-weight: 600;
+        }
+
+        @media (max-width: 800px) {
+            /*p, ul, header {
+                font-size: 1.1rem !important;
+            }*/
+            .class-listing {
+                flex-direction: column;
+                margin-bottom: 10px;
+            }
+
+            .class-listing span {
+                margin: 0;
+            }
+        }
+
+        .writinglist {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .writinglist li {
+            display: flex;
+            align-items: center;
+            margin: 1rem 0;
+        }
+
+        .writinglist img {
+            flex: 0 0 111px;
+            width: 111px;
+            height: 74px;
+            margin-right: 1rem;
+            object-fit: contain;
+            background: white;
+            border: 1px solid #6c757d;
+            border-radius: 0.25rem;
+        }
+    </style>
+</head>
+<body class="h-100 d-flex flex-column">
+<header class="bg-light fixed-top">
+    <nav class="navbar container navbar-expand-sm navbar-light">
+        <span style="font-weight: 500; letter-spacing: -0.017em;"><a class="navbar-brand" href="index.html">Surabhi Bhargava</a></span>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav" style="margin-left: auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html#bio">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="writing.html">Writing</a>
+                </li>
+                <!--                <li class="nav-item">-->
+                <!--                    <a class="nav-link" href="#teaching">Teaching</a>-->
+                <!--                </li>-->
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="files/SurabhiBhargavaCV_nov_2024.pdf" class="text-light">CV</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+</header>
+<main class="container flex-grow-1" style="padding-top:60px">
+    <div class="row my-4" id="papers">
+        <div class="col-xl-12">
+            <h4>Papers & Patents</h4>
+            <ul class="writinglist">
+                <li>
+                    <img alt="" src="images/multi_agent.svg">
+                    <div>[Dec '26] Patent application: <a
+                        href="https://patents.justia.com/patent/20260406074">Generating Responses to User Queries via a Multi-Agent Architecture Including a Router Agent</a>
+                    (US 2026/0406074)</div>
+                </li>
+                <li>
+                    <img alt="" src="images/table_processing.svg">
+                    <div>[Apr '26] Patent application: <a
+                        href="https://patents.justia.com/patent/20260093907">Processing Tables in Documents for Prompt Answering</a>
+                    (US 2026/0093907)</div>
+                </li>
+                <li>
+                    <img alt="" src="images/attribution.svg">
+                    <div>[Jun '25] Patent application: <a
+                        href="https://patents.justia.com/patent/20250181620">Fine-Grained Attribution for Document Question Answering</a>
+                    (US 2025/0181620)</div>
+                </li>
+                <li>
+                    <img alt="" src="images/bias_evaluation.svg">
+                    <div>[May '25] Paper: <a
+                        href="https://arxiv.org/abs/2505.03053">Developing A Framework to Support Human Evaluation of Bias in Generated Free Response Text</a>
+                    at the CHI 2025 Workshop on Human Evaluation and Auditing of Language Models</div>
+                </li>
+                <li>
+                    <img alt="" src="images/ml_lifecycle.png">
+                    <div>[Nov '24] Paper: <a
+                        href="https://www.researchgate.net/profile/Surabhi-Bhargava/publication/386737846_Challenges_Solutions_and_Best_Practices_in_Post-_Deployment_Monitoring_of_Machine_Learning_Models/links/675938526150084b45f9fc40/Challenges-Solutions-and-Best-Practices-in-Post-Deployment-Monitoring-of-Machine-Learning-Models.pdf">Challenges, Solutions, and Best Practices in Post-Deployment Monitoring of Machine Learning Models</a>
+                    in International Journal of Computer Trends and Technology</div>
+                </li>
+                <li>
+                    <img alt="" src="images/grounding.png">
+                    <div>[Jun '19] Paper: <a
+                        href="https://openaccess.thecvf.com/content_CVPR_2019/papers/Akbari_Multi-Level_Multimodal_Common_Semantic_Space_for_Image-Phrase_Grounding_CVPR_2019_paper.pdf">Multi-Level Multimodal Common Semantic Space for Image-Phrase Grounding</a>
+                    at CVPR 2019</div>
+                </li>
+                <li>
+                    <img alt="" src="images/violence_prevent.png">
+                    <div>[Jun '19] Paper: <a
+                        href="https://ojs.aaai.org/index.php/ICWSM/article/view/3214">Multimodal Social Media Analysis for Gang Violence Prevention</a>
+                    at ICWSM 2019</div>
+                </li>
+                <li>
+                    <img alt="" src="images/nuclei.png">
+                    <div>[Jul '17] Paper: <a
+                        href="https://doi.org/10.1109/TMI.2017.2677499">A Dataset and a Technique for Generalized Nuclear Segmentation for Computational Pathology</a>
+                    in IEEE Transactions on Medical Imaging</div>
+                </li>
+                <li>
+                    <img alt="" src="images/two_stage_buffer.svg">
+                    <div>[2015] Paper: <a
+                        href="https://doi.org/10.1109/isvdat.2015.7208075">Timing Model for Two Stage Buffer and Its Application in ECSM Characterization</a>
+                    at the International Symposium on VLSI Design and Test (VDAT) 2015</div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="row my-4" id="articles">
+        <div class="col-xl-12">
+            <h4>Articles</h4>
+            <ul class="writinglist">
+                <li>
+                    <img alt="" src="images/interview.png">
+                    <div>[Jan '22] <a
+                        href="https://medium.com/@surabhi9b/a-recipe-for-taking-better-interviews-4e8619eb0312">A Recipe For Taking Better Interviews</a>
+                    on Medium</div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="row my-4" id="talks">
+        <div class="col-xl-12">
+            <h4>Talks</h4>
+            <ul class="writinglist">
+                <li>
+                    <img alt="" src="images/talk_rag.svg">
+                    <div>[Mar '25] Talk: <a
+                        href="https://www.oreilly.com/live-events/ai-superstream-retrieval-augmented-generation-rag-in-production/0642572012684/">AI Superstream: Retrieval-Augmented Generation (RAG) in Production</a>
+                    at O'Reilly</div>
+                </li>
+                <li>
+                    <img alt="" src="images/talk_resume.svg">
+                    <div>[May '22] Workshop: <a
+                        href="https://docs.google.com/presentation/d/1sKk1i02q6L67JbLTpLbXp_zd-FgMuOnL/edit?usp=sharing&ouid=113093049621160145240&rtpof=true&sd=true">Building a Powerful Resume & SOP</a>
+                    at IIIT Delhi</div>
+                </li>
+                <li>
+                    <img alt="" src="images/talk_model_monitoring.svg">
+                    <div>[Feb '22] Talk: <a
+                        href="https://www.youtube.com/watch?v=wmB-qftTf4Y">You Deployed Your Machine Learning Model, What Could Possibly Go Wrong?</a>
+                    at REWORK Enterprise AI Summit</div>
+                </li>
+                <li>
+                    <img alt="" src="images/talk_panel.svg">
+                    <div>[Aug '21] Panel: <a
+                        href="https://www.youtube.com/watch?v=J8X_1d6f7iw">Computer Vision In Industry: Use Cases, Challenges, & Roadmap</a>
+                    at AI4 Conference</div>
+                </li>
+                <li>
+                    <img alt="" src="images/talk_few_shot.svg">
+                    <div>[Mar '21] Talk: <a
+                        href="https://talks.codemotion.com/active-few-shot-learning-the-future-of-t">Active few shot learning: The future of training Machine Learning models</a>
+                    at Codemotion Conference (English & Italian editions)</div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+</main>
+<footer class=" bg-secondary text-white">
+    <div class=" container py-4" id="contact" style="margin: 0 auto">
+        <div class="row">
+            <div class="col">
+                <h4>CONTACT</h4>
+                <span class="text-white-50">Email: </span>surabhi9b [at] gmail [dot] com<br>
+            </div>
+            <div class="col">
+                <h4>LINKS</h4>
+                <a href="https://scholar.google.com/citations?user=ycyKU7wAAAAJ&hl=en" class="text-light">Google
+                    Scholar</a><br/>
+                <a href="https://www.linkedin.com/in/surabhibhargava/" class="text-light">LinkedIn</a><br/>
+                <a href="llms.txt" class="text-light">llms.txt</a><br/>
+
+            </div>
+        </div>
+        <div class="mt-3 small text-white-50">
+            Last updated: <a href="https://github.com/surabhibhargava/surabhibhargava.github.io/commits/master"
+                             class="text-light" id="last-updated">December 31, 2026</a>
+        </div>
+    </div>
+</footer>
+<script>
+    // Show the date this page was last published
+    document.getElementById('last-updated').textContent = new Date(document.lastModified)
+        .toLocaleDateString('en-US', {year: 'numeric', month: 'long', day: 'numeric'});
+</script>
+</body>
+</html>

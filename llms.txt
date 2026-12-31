@@ -1,0 +1,48 @@
+# Surabhi Bhargava
+
+> Staff Machine Learning Engineer at Apple, working on Generative AI initiatives in health. Previously a Machine Learning Tech Lead at Adobe, leading Generative AI work for Acrobat, including multi-agent systems, multi-document Q&A, Retrieval-Augmented Generation (RAG) pipelines, LLM evaluation, and user intent detection.
+
+Specializes in Generative AI, Computer Vision, and Natural Language Processing, with a focus on taking machine learning research into production. Worked on AI Assistant for Acrobat and Liquid Mode at Adobe, named TIME Best Inventions in 2024 and 2023, respectively. Over 1,700 research citations.
+
+## Pages
+
+- [Home](https://surabhibhargava.github.io/): Bio, career updates, awards, press, and contact details.
+- [Writing and talks](https://surabhibhargava.github.io/writing.html): Papers, patent applications, articles, and talks, newest first.
+
+## Papers
+
+- [Developing A Framework to Support Human Evaluation of Bias in Generated Free Response Text](https://arxiv.org/abs/2505.03053): A semi-automated framework for evaluating bias in free-text LLM responses, built around human insight. CHI 2025 workshop.
+- [Challenges, Solutions, and Best Practices in Post-Deployment Monitoring of Machine Learning Models](https://www.researchgate.net/profile/Surabhi-Bhargava/publication/386737846_Challenges_Solutions_and_Best_Practices_in_Post-_Deployment_Monitoring_of_Machine_Learning_Models/links/675938526150084b45f9fc40/Challenges-Solutions-and-Best-Practices-in-Post-Deployment-Monitoring-of-Machine-Learning-Models.pdf): Monitoring machine learning models once they are in production. IJCTT, 2024.
+- [Multi-Level Multimodal Common Semantic Space for Image-Phrase Grounding](https://openaccess.thecvf.com/content_CVPR_2019/html/Akbari_Multi-Level_Multimodal_Common_Semantic_Space_for_Image-Phrase_Grounding_CVPR_2019_paper.html): Linking phrases to image regions by learning a semantic space shared by text and images. CVPR 2019.
+- [Multimodal Social Media Analysis for Gang Violence Prevention](https://ojs.aaai.org/index.php/ICWSM/article/view/3214): Combining image and text features to identify social media content that may lead to violence. ICWSM 2019.
+- [A Dataset and a Technique for Generalized Nuclear Segmentation for Computational Pathology](https://doi.org/10.1109/TMI.2017.2677499): A public dataset of annotated tissue images and a CNN-based method for segmenting nuclei across organs. IEEE Transactions on Medical Imaging, 2017.
+- [Timing Model for Two Stage Buffer and Its Application in ECSM Characterization](https://doi.org/10.1109/isvdat.2015.7208075): An analytical timing model for two-stage buffers in chip design. VDAT 2015.
+
+## Patent Applications
+
+- [Generating Responses to User Queries via a Multi-Agent Architecture Including a Router Agent](https://patents.justia.com/patent/20260406074): A router agent calls task-specific agents based on the intent and context of a query. US 2026/0406074.
+- [Processing Tables in Documents for Prompt Answering](https://patents.justia.com/patent/20260093907): Restructures tables with spanning cells so a model can answer questions about them. US 2026/0093907.
+- [Fine-Grained Attribution for Document Question Answering](https://patents.justia.com/patent/20250181620): Traces selected parts of a generated answer back to their sources. US 2025/0181620.
+
+## Articles
+
+- [A Recipe For Taking Better Interviews](https://medium.com/@surabhi9b/a-recipe-for-taking-better-interviews-4e8619eb0312): An article on interviewing. Medium, 2022.
+
+## Talks
+
+- [AI Superstream: Retrieval-Augmented Generation (RAG) in Production](https://www.oreilly.com/live-events/ai-superstream-retrieval-augmented-generation-rag-in-production/0642572012684/): O'Reilly, March 2025.
+- [Building a Powerful Resume & SOP](https://docs.google.com/presentation/d/1sKk1i02q6L67JbLTpLbXp_zd-FgMuOnL/edit?usp=sharing&ouid=113093049621160145240&rtpof=true&sd=true): Workshop slides. IIIT Delhi, May 2022.
+- [You Deployed Your Machine Learning Model, What Could Possibly Go Wrong?](https://www.youtube.com/watch?v=wmB-qftTf4Y): Video. REWORK Enterprise AI Summit, February 2022.
+- [Computer Vision In Industry: Use Cases, Challenges, & Roadmap](https://www.youtube.com/watch?v=J8X_1d6f7iw): Panel discussion video. AI4 Conference, August 2021.
+- [Active few shot learning: The future of training Machine Learning models](https://talks.codemotion.com/active-few-shot-learning-the-future-of-t): Codemotion Conference, March 2021.
+
+## Press
+
+- [I Got Ahead at Adobe by Building Fast and Embracing Vulnerability](https://www.businessinsider.com/career-adobe-machine-learning-ai-prototyping-fast-vulnerability-tech-2025-4): As-told-to essay on career growth at Adobe. Business Insider, April 2025.
+- [From Declarative to Iterative: How Software Development is Evolving](https://www.informationweek.com/software-services/from-declarative-to-iterative-how-software-development-is-evolving): Quoted. InformationWeek, November 2024.
+- [The Future of LLMs](https://usetech.com/news/new-usetech-blog-post-the-future-of-llms-how-can-you-leverage-them-to-enhance-your-business-efficiency/): Quoted. Usetech, November 2024.
+
+## Profiles
+
+- [Google Scholar](https://scholar.google.com/citations?user=ycyKU7wAAAAJ&hl=en): Full publication list and citations.
+- [LinkedIn](https://www.linkedin.com/in/surabhibhargava/): Professional profile and contact.
