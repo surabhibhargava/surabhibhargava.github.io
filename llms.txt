@@ -31,6 +31,7 @@ Specializes in Generative AI, Computer Vision, and Natural Language Processing, 
 
 ## Talks
 
+- [7 Steps to Building Production GenAI Apps](https://podcasts.apple.com/us/podcast/ep28-7-steps-to-building-production-genai-apps/id1780934430?i=1000709589780): Podcast episode. Data Neighbor Podcast, May 2025.
 - [AI Superstream: Retrieval-Augmented Generation (RAG) in Production](https://www.oreilly.com/live-events/ai-superstream-retrieval-augmented-generation-rag-in-production/0642572012684/): O'Reilly, March 2025.
 - [Building a Powerful Resume & SOP](https://docs.google.com/presentation/d/1sKk1i02q6L67JbLTpLbXp_zd-FgMuOnL/edit?usp=sharing&ouid=113093049621160145240&rtpof=true&sd=true): Workshop slides. IIIT Delhi, May 2022.
 - [You Deployed Your Machine Learning Model, What Could Possibly Go Wrong?](https://www.youtube.com/watch?v=wmB-qftTf4Y): Video. REWORK Enterprise AI Summit, February 2022.
