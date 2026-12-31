@@ -136,6 +136,18 @@
                 margin: 0;
             }
         }
+
+        .contact-links a {
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        .contact-links a + a::before {
+            content: "·";
+            display: inline-block;
+            margin: 0 .5rem 0 .25rem;
+            color: #6c757d;
+        }
     </style>
 </head>
 <body class="h-100 d-flex flex-column">
@@ -158,9 +170,6 @@
                 <!--                    <a class="nav-link" href="#teaching">Teaching</a>-->
                 <!--                </li>-->
                 <li class="nav-item">
-                    <a class="nav-link" href="#contact">Contact</a>
-                </li>
-                <li class="nav-item">
                     <a class="nav-link" href="files/SurabhiBhargavaCV.pdf" class="text-light">CV</a>
                 </li>
             </ul>
@@ -171,6 +180,11 @@
     <div class="row my-4" id="bio">
         <div class="col-md-auto">
             <img class="headshot" src="images/surabhi_headshot.jpg"/>
+            <div class="contact-links mt-2">
+                <a href="mailto:surabhi9b@gmail.com">Email</a>
+                <a href="https://www.linkedin.com/in/surabhibhargava/">LinkedIn</a>
+                <a href="https://scholar.google.com/citations?user=ycyKU7wAAAAJ&hl=en">Scholar</a>
+            </div>
         </div>
         <div class="col-md mt-4 mt-md-0" style="align-self:center">
             <p> I am a Staff Machine Learning Engineer at Apple, working on Generative AI initiatives in health, with a
